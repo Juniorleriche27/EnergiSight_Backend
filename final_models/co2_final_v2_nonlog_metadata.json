@@ -1,0 +1,58 @@
+{
+  "target": "y_co2",
+  "mode": "non_log_final",
+  "split": {
+    "train": 2142,
+    "val": 536,
+    "test": 670
+  },
+  "best_iteration": 38,
+  "best_val_rmse": 166.22332096169905,
+  "model_val": {
+    "RMSE": 179.84844375923402,
+    "MAE": 69.74939586874264,
+    "R2": 0.29324722798452274
+  },
+  "model_test": {
+    "RMSE": 239.94792232722068,
+    "MAE": 68.6380556058172,
+    "R2": 0.8409072188510823
+  },
+  "baseline_val": {
+    "RMSE": 214.8913293417446,
+    "MAE": 124.0285379126775,
+    "R2": -0.009001791017977157
+  },
+  "baseline_test": {
+    "RMSE": 601.5935853191087,
+    "MAE": 152.20692250233427,
+    "R2": -5.268444714667808e-05
+  },
+  "booster_file": "final_models\\co2_final_v2_nonlog_xgb_booster.json",
+  "preprocessor_file": "final_models\\co2_final_v2_nonlog_preprocessor.joblib",
+  "num_used": [
+    "DataYear",
+    "CouncilDistrictCode",
+    "Latitude",
+    "Longitude",
+    "NumberofBuildings",
+    "NumberofFloors",
+    "PropertyGFATotal",
+    "PropertyGFAParking",
+    "LargestPropertyUseTypeGFA",
+    "SecondLargestPropertyUseTypeGFA",
+    "ENERGYSTARScore",
+    "HasSecondProperty",
+    "BuildingAge",
+    "GFA_per_floor",
+    "Floors_is_zero"
+  ],
+  "cat_used": [
+    "BuildingType",
+    "PrimaryPropertyType",
+    "Neighborhood",
+    "LargestPropertyUseType",
+    "SecondLargestPropertyUseType",
+    "ComplianceStatus"
+  ]
+}
