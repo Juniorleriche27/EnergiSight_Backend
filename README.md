@@ -27,3 +27,15 @@ Examples:
 - `ALLOWED_ORIGINS=https://energisight.vercel.app,https://energisight-git-main.vercel.app`
 
 If not set, the API defaults to `*` for quick testing.
+
+## Push to Hugging Face Space
+
+Create a Docker Space, then push:
+
+```bash
+git remote add hf https://huggingface.co/spaces/<your-username>/<your-space-name>
+git push hf main
+```
+
+Recommended Space Variables:
+- `ALLOWED_ORIGINS=https://<your-vercel-domain>`
